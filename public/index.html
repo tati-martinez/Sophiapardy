@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quiz board</title>
+<meta name="claude:search" content="A game-show quiz board of categories and point values. You write your own clues on the board, then run the game with players or teams, scores, a double-or-lose wager tile called Sophia’s Double and a final round. Dark blue gradient tiles on a winter night with falling snow. Also known as a trivia board, category quiz, or answer-and-question game show board.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1866'/%3E%3Cpath d='M5 6h6v5H5zM13 6h6v5h-6zM21 6h6v5h-6zM5 13h6v5H5zM21 13h6v5h-6zM5 20h6v5H5zM13 20h6v5h-6z' fill='%23ffffff'/%3E%3Cpath d='M13 13h6v5h-6z' fill='%23ffc42e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"><svg viewBox="0 0 1200 240" preserveAspectRatio="none"><path d="M0 120Q200 30 430 110T860 80T1200 120V240H0Z" fill="#1a3190"/><path d="M0 175Q260 80 560 165T1200 140V240H0Z" fill="#2440a8"/><path d="M0 215Q340 140 700 205T1200 190V240H0Z" fill="#3450b8" stroke="#fff" stroke-width="7"/></svg><canvas id="snow"></canvas></div>
+<main id="app"><h1 class="loading">Quiz board</h1></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
